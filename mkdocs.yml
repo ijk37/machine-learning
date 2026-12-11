@@ -1,0 +1,201 @@
+site_name: Machine Learning
+site_description: A general-purpose data mining and machine learning course for self-study, classrooms, and team training — data and preprocessing, similarity, rule-based classifiers, decision trees, Naive Bayes, k-NN, model evaluation, regression, linear models, neural networks, and deep learning.
+site_author: Jahid
+site_url: https://ijk37.com/machine-learning/
+
+repo_name: ijk37/machine-learning
+repo_url: https://github.com/ijk37/machine-learning
+edit_uri: edit/main/
+
+docs_dir: .
+site_dir: ../machine-learning-site
+use_directory_urls: false
+exclude_docs: |
+  /README.md
+  mkdocs.yml
+  requirements.txt
+  .gitignore
+  .claude/**
+  .git/**
+  .venv/**
+  05-resources/**
+  !05-resources/README.md
+  tools/**
+  assets/site_design.md
+  01-notes.md
+  02-exercises.md
+  03-quiz.md
+  04-projects.md
+  03-quiz/README.md
+  **/__pycache__/**
+  04-projects/*/output/
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: assets/images/ml-logo.svg
+  favicon: assets/images/favicon.svg
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - announce.dismiss
+    - content.action.edit
+    - content.code.copy
+    - content.code.select
+    - content.tabs.link
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.path
+    - navigation.top
+    - search.highlight
+    - search.share
+    - search.suggest
+    - toc.follow
+
+plugins:
+  - same-dir
+  - search
+  - callouts
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - sane_lists
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/javascripts/extra.js
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ijk37/machine-learning
+      name: GitHub repository
+
+not_in_nav: |
+  README.md
+
+nav:
+  - Home: index.md
+  - Notes:
+      - Overview: 01-notes/README.md
+      - "01 · Foundations of Data Mining":
+          - "What Is Data Mining?": 01-notes/01-01-what-is-data-mining.md
+          - "Data Mining Tasks": 01-notes/01-02-data-mining-tasks.md
+          - "The Process & Ethics": 01-notes/01-03-process-and-ethics.md
+      - "02 · Data & Data Quality":
+          - "Attributes & Measurement Scales": 01-notes/02-01-attributes-and-scales.md
+          - "Types of Data Sets": 01-notes/02-02-types-of-data-sets.md
+          - "Data Quality": 01-notes/02-03-data-quality.md
+      - "03 · Data Preprocessing":
+          - "Aggregation & Sampling": 01-notes/03-01-aggregation-and-sampling.md
+          - "Discretization & Encoding": 01-notes/03-02-discretization-and-encoding.md
+          - "Normalization & Transformation": 01-notes/03-03-normalization-and-transformation.md
+          - "Dimensionality & Feature Selection": 01-notes/03-04-dimensionality-and-feature-selection.md
+      - "04 · Similarity & Distance":
+          - "Distance Measures": 01-notes/04-01-distance-measures.md
+          - "Similarity: Binary, Sets & Vectors": 01-notes/04-02-similarity-measures.md
+          - "Choosing a Proximity Measure": 01-notes/04-03-choosing-a-proximity-measure.md
+      - "05 · Rule-Based Classification":
+          - "The Classification Task": 01-notes/05-01-classification-task.md
+          - "Rule-Based Classifiers": 01-notes/05-02-rule-based-classifiers.md
+          - "Learning Rules: Covering & RIPPER": 01-notes/05-03-learning-rules.md
+      - "06 · Decision Trees":
+          - "Hunt's Algorithm & Test Conditions": 01-notes/06-01-hunts-algorithm-and-splits.md
+          - "Impurity: Entropy, Gini & Error": 01-notes/06-02-impurity-measures.md
+          - "Gain, Gain Ratio & Gini Split": 01-notes/06-03-choosing-the-best-split.md
+          - "Trees in Practice": 01-notes/06-04-trees-in-practice.md
+      - "07 · Bayes & Nearest Neighbors":
+          - "Bayes' Theorem for Classification": 01-notes/07-01-bayes-theorem.md
+          - "Naive Bayes in Practice": 01-notes/07-02-naive-bayes.md
+          - "k-Nearest Neighbors": 01-notes/07-03-k-nearest-neighbors.md
+      - "08 · Evaluation & Overfitting":
+          - "Confusion Matrix & Metrics": 01-notes/08-01-confusion-matrix-and-metrics.md
+          - "ROC Curves, AUC & Costs": 01-notes/08-02-roc-and-cost-sensitive.md
+          - "Holdout & Cross-Validation": 01-notes/08-03-holdout-and-cross-validation.md
+          - "Overfitting & Model Selection": 01-notes/08-04-overfitting-and-model-selection.md
+      - "09 · Regression & Linear Models":
+          - "Linear Regression": 01-notes/09-01-linear-regression.md
+          - "Gradient Descent": 01-notes/09-02-gradient-descent.md
+          - "Evaluating Regression": 01-notes/09-03-evaluating-regression.md
+          - "Discriminants & the Perceptron": 01-notes/09-04-linear-discriminants-and-perceptron.md
+          - "Logistic Regression": 01-notes/09-05-logistic-regression.md
+      - "10 · Neural Networks & Deep Learning":
+          - "Neurons & Perceptrons": 01-notes/10-01-neurons-and-perceptrons.md
+          - "Multilayer Networks & Backprop": 01-notes/10-02-multilayer-networks-and-backprop.md
+          - "Training Neural Networks": 01-notes/10-03-training-neural-networks.md
+          - "Deep Learning": 01-notes/10-04-deep-learning.md
+  - Exercises:
+      - Overview: 02-exercises/README.md
+      - "01 · Foundations": 02-exercises/01-foundations-exe.md
+      - "02 · Data & Data Quality": 02-exercises/02-data-exe.md
+      - "03 · Data Preprocessing": 02-exercises/03-preprocessing-exe.md
+      - "04 · Similarity & Distance": 02-exercises/04-similarity-exe.md
+      - "05 · Rule-Based Classification": 02-exercises/05-rule-based-exe.md
+      - "06 · Decision Trees": 02-exercises/06-decision-trees-exe.md
+      - "07 · Bayes & Nearest Neighbors": 02-exercises/07-bayes-knn-exe.md
+      - "08 · Evaluation & Overfitting": 02-exercises/08-evaluation-exe.md
+      - "09 · Regression & Linear Models": 02-exercises/09-regression-linear-models-exe.md
+      - "10 · Neural Networks & Deep Learning": 02-exercises/10-neural-networks-exe.md
+  - Quiz: 03-quiz/index.html
+  - Projects:
+      - Overview: 04-projects/README.md
+      - "01 · Data Quality Profiler": 04-projects/01-data-quality-profiler/README.md
+      - "02 · Preprocessing Toolkit": 04-projects/02-preprocessing-toolkit/README.md
+      - "03 · Similarity Search": 04-projects/03-similarity-search/README.md
+      - "04 · Rule Learner": 04-projects/04-rule-learner/README.md
+      - "05 · Decision Tree from Scratch": 04-projects/05-decision-tree-from-scratch/README.md
+      - "06 · Naive Bayes Spam Filter": 04-projects/06-naive-bayes-spam-filter/README.md
+      - "07 · k-NN & Choosing k": 04-projects/07-knn-and-choosing-k/README.md
+      - "08 · Evaluation Lab": 04-projects/08-evaluation-lab/README.md
+      - "09 · Linear Regression Lab": 04-projects/09-linear-regression-lab/README.md
+      - "10 · Perceptron & Logistic Regression": 04-projects/10-perceptron-and-logistic-regression/README.md
+      - "11 · Neural Network from Scratch": 04-projects/11-neural-network-from-scratch/README.md
+      - "12 · Capstone: Classification Study": 04-projects/12-capstone-classification-study/README.md
+  - Resources: 05-resources/README.md

@@ -1,0 +1,37 @@
+customer,shopper_type,items
+C01,baker,baking soda;chia seeds;eggs;flour;sugar;vanilla
+C02,breakfast,bread;flour;jam;milk;orange juice
+C03,barbecue,burger buns;cereal;cocoa;corn;ketchup;lemonade;mustard
+C04,health,almond milk;bread;chia seeds;cocoa;hummus;lentils;tofu
+C05,household,batteries;cocoa;corn;detergent;dish soap;light bulbs;sponges;trash bags
+C06,light,baking soda
+C07,breakfast,bananas;bread;cereal;honey;jam;milk;paper towels
+C08,barbecue,almond milk;charcoal;corn;lemonade;sausages;steak
+C09,health,charcoal;chia seeds;hummus;kale;lentils;quinoa;spinach;tofu;trash bags
+C10,household,batteries;cocoa;dish soap;foil;lentils;light bulbs;paper towels;sponges;trash bags
+C11,baker,baking soda;bread;butter;chia seeds;cocoa;eggs;vanilla
+C12,light,flour
+C13,barbecue,batteries;burger buns;cereal;charcoal;corn;flour;ketchup;sausages;steak
+C14,health,almond milk;chia seeds;hummus;kale;lentils;spinach;tofu;vanilla
+C15,household,burger buns;dish soap;foil;paper towels;sponges
+C16,baker,baking soda;butter;cocoa;eggs;flour;vanilla;yeast
+C17,breakfast,bananas;bread;cereal;coffee;honey;jam;kale;milk
+C18,light,corn;sponges
+C19,health,almond milk;chia seeds;honey;lentils;mustard;quinoa;tofu
+C20,household,batteries;dish soap;foil;lemonade;light bulbs;orange juice;paper towels
+C21,baker,baking soda;butter;eggs;flour;jam;mustard;spinach;sugar;vanilla;yeast
+C22,breakfast,bread;burger buns;cereal;foil;milk;orange juice;vanilla
+C23,barbecue,bread;charcoal;corn;kale;ketchup;sausages;steak
+C24,light,yeast
+C25,household,batteries;coffee;dish soap;flour;foil;trash bags
+C26,baker,baking soda;butter;charcoal;flour;kale;steak;vanilla
+C27,breakfast,bananas;bread;cereal;coffee;light bulbs;milk;orange juice
+C28,barbecue,burger buns;chia seeds;corn;kale;ketchup;sausages;steak;tofu
+C29,health,almond milk;chia seeds;hummus;lentils;quinoa;spinach;sugar;tofu
+C30,light,corn;steak
+C31,baker,cocoa;flour;ketchup;lentils;steak;sugar;yeast
+C32,breakfast,bananas;coffee;honey;milk;steak
+C33,barbecue,charcoal;corn;ketchup;lemonade;mustard;quinoa;sausages;steak
+C34,health,hummus;ketchup;quinoa;spinach;tofu
+C35,household,batteries;detergent;foil;mustard;paper towels;quinoa;trash bags;vanilla
+C36,light,orange juice

@@ -1,0 +1,18 @@
+R01	battery life is great and the battery charges fast
+R02	the battery drains quickly and battery life is poor
+R03	screen is bright and sharp with great colors
+R04	the screen cracked after a week and the screen flickers
+R05	delivery was fast and the package arrived early
+R06	delivery took three weeks and the package was damaged
+R07	customer service was helpful and replaced my charger
+R08	customer service never answered my emails about the refund
+R09	great phone with a sharp screen and long battery life
+R10	the camera takes sharp photos even at night
+R11	photos look blurry and the camera app crashes
+R12	charger stopped working and the battery will not charge
+R13	fast delivery and great customer service
+R14	the speaker is loud and clear for music and calls
+R15	calls drop often and the speaker crackles
+R16	battery
+R17	screen screen screen bright bright sharp
+R18	battery life is great and the battery charges fast battery life is great and the battery charges fast

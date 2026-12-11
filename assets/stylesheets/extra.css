@@ -1,0 +1,221 @@
+/* ── Machine Learning · berry magenta & indigo theme ─────────────────── */
+
+:root {
+  --ml-berry: #9B1B5F;
+  --ml-berry-dark: #5E0F3A;
+  --ml-berry-bright: #C2307E;
+  --ml-berry-light: #E472AE;
+  --ml-indigo: #3B4BA8;
+  --ml-indigo-deep: #2A3680;
+  --ml-indigo-bright: #8E9CF0;
+  --ml-indigo-soft: #C3CAF7;
+  --ml-ink: #1C1219;
+  --ml-border: rgba(28, 18, 25, 0.14);
+
+  /* Drive Material's primary (header/nav/footer/links) and accent (hover) */
+  --md-primary-fg-color: #9B1B5F;
+  --md-primary-fg-color--light: #C2307E;
+  --md-primary-fg-color--dark: #5E0F3A;
+  --md-accent-fg-color: #3B4BA8;
+  --md-typeset-a-color: #3B4BA8;     /* indigo links on light backgrounds */
+}
+
+[data-md-color-scheme="slate"] {
+  --ml-border: rgba(255, 255, 255, 0.16);
+  --md-primary-fg-color: #9B1B5F;
+  --md-primary-fg-color--light: #C2307E;
+  --md-primary-fg-color--dark: #5E0F3A;
+  --md-accent-fg-color: #8E9CF0;     /* brighter indigo reads better on dark */
+  --md-typeset-a-color: #8E9CF0;
+}
+
+.md-header,
+.md-tabs {
+  box-shadow: none;
+}
+
+/* indigo hairline under the header/tabs for the two-tone look */
+.md-tabs {
+  border-bottom: 3px solid var(--ml-indigo);
+}
+
+.md-header__title {
+  font-weight: 700;
+}
+
+.md-typeset h1,
+.md-typeset h2 {
+  font-weight: 750;
+  letter-spacing: 0;
+}
+
+.md-typeset h1 {
+  margin-bottom: 0.9rem;
+  color: var(--ml-berry);
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: var(--ml-berry-light);
+}
+
+.md-typeset h2 {
+  border-bottom: 2px solid var(--ml-indigo);
+  padding-bottom: 0.35rem;
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid var(--ml-border);
+  border-radius: 0.4rem;
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--ml-berry);
+  color: #fff;
+  font-weight: 700;
+}
+
+.md-typeset code {
+  border-radius: 0.25rem;
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0.45rem;
+}
+
+/* indigo left rule on blockquotes */
+.md-typeset blockquote {
+  border-left: 0.2rem solid var(--ml-indigo);
+}
+
+/* ── Home hero cards ──────────────────────────────────────────────────── */
+.ml-hero-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  margin: 1.5rem 0 2rem;
+}
+
+.md-typeset .ml-card {
+  align-items: center;
+  border: 1px solid var(--ml-border);
+  border-left: 0.35rem solid var(--ml-berry);
+  border-radius: 0.5rem;
+  color: var(--md-default-fg-color);
+  display: flex;
+  font-size: 1.05rem;
+  font-weight: 700;
+  gap: 0.55rem;
+  min-height: 5rem;
+  padding: 1rem;
+  text-decoration: none;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.md-typeset .ml-card:hover {
+  border-color: var(--ml-indigo);
+  box-shadow: 0 0.55rem 1.4rem rgba(155, 27, 95, 0.22);
+  transform: translateY(-2px);
+}
+
+.md-typeset .ml-card-notes { border-left-color: var(--ml-berry); }
+.md-typeset .ml-card-exercises { border-left-color: var(--ml-indigo); }
+.md-typeset .ml-card-quiz { border-left-color: var(--ml-berry-bright); }
+.md-typeset .ml-card-projects { border-left-color: var(--ml-indigo-deep); }
+.md-typeset .ml-card-resources { border-left-color: var(--ml-berry-dark); }
+
+/* ── Part chips (Data / Classification / Models) ───────────────── */
+.md-typeset .ml-part {
+  border-radius: 0.35rem;
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin-right: 0.3rem;
+  padding: 0.12rem 0.45rem;
+  text-transform: uppercase;
+}
+
+.md-typeset .ml-part-data { background: rgba(155, 27, 95, 0.13); color: var(--ml-berry); }
+.md-typeset .ml-part-class { background: rgba(59, 75, 168, 0.16); color: var(--ml-indigo-deep); }
+.md-typeset .ml-part-models { background: rgba(94, 15, 58, 0.12); color: var(--ml-berry-dark); }
+
+[data-md-color-scheme="slate"] .md-typeset .ml-part-data { color: var(--ml-berry-light); }
+[data-md-color-scheme="slate"] .md-typeset .ml-part-class { color: var(--ml-indigo-soft); }
+[data-md-color-scheme="slate"] .md-typeset .ml-part-models { color: #F2A9CF; }
+
+.md-nav__item .md-nav__link--active {
+  font-weight: 700;
+}
+
+.md-footer {
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .ml-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .md-typeset .ml-card {
+    min-height: 4.25rem;
+  }
+}
+
+/* Learning resource hub navigation: right rail */
+.resource-sidebar-hub {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+}
+
+.resource-sidebar-hub__title {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  margin-bottom: 0.1rem;
+  text-transform: uppercase;
+}
+
+.resource-sidebar-hub__button {
+  align-items: center;
+  border: 1px solid var(--course-hub-color, var(--md-primary-fg-color));
+  border-radius: 0.45rem;
+  color: var(--course-hub-color, var(--md-primary-fg-color));
+  display: flex;
+  font-size: 0.68rem;
+  font-weight: 800;
+  justify-content: space-between;
+  line-height: 1.25;
+  padding: 0.42rem 0.5rem;
+  text-decoration: none;
+  transition: background-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.resource-sidebar-hub__button::after {
+  content: "\2192";
+  flex-shrink: 0;
+  font-weight: 900;
+  margin-left: 0.45rem;
+}
+
+.resource-sidebar-hub__button:hover {
+  background-color: color-mix(in srgb, var(--course-hub-color, var(--md-primary-fg-color)) 10%, transparent);
+  box-shadow: 0 0.25rem 0.65rem color-mix(in srgb, var(--course-hub-color, var(--md-primary-fg-color)) 15%, transparent);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.resource-sidebar-hub__home { --course-hub-color: var(--md-primary-fg-color); }
+.resource-sidebar-hub__dsai { --course-hub-color: #34526b; }
+.resource-sidebar-hub__cyber { --course-hub-color: #b4122e; }
+
+[data-md-color-scheme="slate"] .resource-sidebar-hub__home { --course-hub-color: var(--ml-berry-light); }
+[data-md-color-scheme="slate"] .resource-sidebar-hub__dsai { --course-hub-color: #7fa3c2; }
+[data-md-color-scheme="slate"] .resource-sidebar-hub__cyber { --course-hub-color: #ef5d75; }

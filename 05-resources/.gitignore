@@ -1,0 +1,5 @@
+# Local-only course material (slides, study guides, graded coursework) — not published.
+# Only this folder's README.md is tracked.
+*
+!.gitignore
+!README.md
