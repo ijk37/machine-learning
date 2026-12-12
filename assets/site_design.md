@@ -132,7 +132,7 @@ Key plugin/extension roles:
 - **`callouts`**: so `> [!NOTE]`, `> [!TIP]`, `> [!WARNING]` (quotes on GitHub) become styled admonitions on the site. One syntax, both platforms.
 - **`md_in_html` + `<div markdown>`**: MkDocs rewrites Markdown links to `.html`, but **not** raw `<a href="x.md">`. So all navigation must be **Markdown links inside a `markdown`-enabled div**, never raw HTML anchors (see §8).
 - **`attr_list`**: lets `[Text](url){ .ml-card }` become styled cards on the home page.
-- **`sane_lists`**: Python-Markdown otherwise renumbers an ordered list from 1 whatever its first number, which breaks exercise answers and tasks that continue a list after a code block.
+- **`sane_lists`**: Python-Markdown otherwise renumbers an ordered list from 1 whatever its first number, which breaks exercise answers and tasks that continue a list after a code block. Indent a sub-list **4 spaces** under its item: Python-Markdown does not nest a 3-space sub-list, and with `sane_lists` it runs into the item's text.
 - **`navigation.indexes`**: turns each `README.md` into its folder's index, so section URLs are clean directories.
 
 > [!IMPORTANT]

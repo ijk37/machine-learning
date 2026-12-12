@@ -64,10 +64,10 @@ Neither is wrong. If you're grouping customers by **budget**, use Euclidean. If 
 Real records mix numeric, ordinal, nominal, and binary attributes. A standard approach (Gower's similarity) is:
 
 1. Compute a similarity **per attribute**, each on a 0–1 scale:
-   - **Numeric:** `1 − |x − y| / range`
-   - **Ordinal:** map to ranks, then treat as numeric
-   - **Nominal:** 1 if equal, 0 if not
-   - **Asymmetric binary:** skip the attribute when both values are 0
+    - **Numeric:** `1 − |x − y| / range`
+    - **Ordinal:** map to ranks, then treat as numeric
+    - **Nominal:** 1 if equal, 0 if not
+    - **Asymmetric binary:** skip the attribute when both values are 0
 2. Average the per-attribute similarities (optionally with weights for important attributes).
 
 **Worked example:** two customers; age ranges over 50 years and income over $100k in the dataset.

@@ -81,8 +81,8 @@ Treat {R1, R2, R3} from Q2 as one rule set.
 **Solution**
 
 1. **No.** Two records trigger two rules each:
-   - #5 (Self, Poor, No) triggers R1 (→ Yes) **and** R3 (→ No): a **conflict**.
-   - #7 (Self, Good, No) triggers R2 and R3, which both say No: an overlap, but a harmless one.
+    - \#5 (Self, Poor, No) triggers R1 (→ Yes) **and** R3 (→ No): a **conflict**.
+    - \#7 (Self, Good, No) triggers R2 and R3, which both say No: an overlap, but a harmless one.
 2. **No.** #4 and #10 (both Salaried with Fair credit) trigger no rule.
 
 The fixes are the ones from the notes: order the rules into a decision list to settle the conflicts, and add a default rule to catch the uncovered records.
