@@ -67,6 +67,7 @@ Aggregation discards detail. Monthly totals can't tell you which weekday is busi
 | **Without replacement** | A selected object is removed from the pool | Usual choice; no duplicates in the sample |
 | **With replacement** | A selected object stays in the pool and can be picked again | Bootstrap methods; the sample can contain duplicates |
 | **Stratified sampling** | Split the data into groups (strata), then sample from each group | Groups of very different sizes; you need every group represented |
+| **Cluster sampling** | Split the data into groups (clusters), pick some groups at random, and use every record in them | Records come in natural groups (stores, schools, cities) and reaching every group is costly |
 
 ### Why stratify? A worked example
 
@@ -83,6 +84,30 @@ Stratified sample, 5% from each stratum:
 ```
 
 Stratification can also deliberately **over-represent** a rare group: draw equal numbers from each class so that a classifier sees enough examples of the rare one. That changes the class proportions, and Module 08 shows how to account for it ([08-03](08-03-holdout-and-cross-validation.md)).
+
+### Stratified vs. cluster sampling
+
+Both methods start by splitting the data into groups. The difference is what gets chosen at random: **stratified sampling takes some records from all groups; cluster sampling takes all records from some groups**.
+
+A retailer has **50** stores with **200** customers each (10,000 in total) and wants a sample of 1,000:
+
+```text
+Stratified:  20 random customers from each of the 50 stores   = 20 × 50  = 1,000
+Cluster:     5 random stores, all 200 customers in each       = 5 × 200  = 1,000
+```
+
+| | Stratified | Cluster |
+|---|---|---|
+| **Chosen at random** | Records within each group | The groups themselves |
+| **Groups represented** | All of them | Only the chosen ones |
+| **Works best when** | Groups differ from each other but are similar inside | Each group is a small mix of the whole population |
+| **Main benefit** | Precise; no group is missed | Cheap: you visit 5 stores instead of 50 |
+| **Main risk** | You must know every record's group beforehand | Unrepresentative if the chosen groups are unusual |
+
+If you pick random clusters and then draw a random sample *within* each one, it's called **two-stage cluster sampling**.
+
+> [!NOTE]
+> Cluster *sampling* is not *clustering*. In cluster sampling the groups already exist (stores, schools); clustering is the data mining task that discovers groups ([01-02](01-02-data-mining-tasks.md)).
 
 ---
 
@@ -126,11 +151,13 @@ accuracy
 | Simple random sample | Every object equally likely to be chosen |
 | With / without replacement | Chosen objects can / cannot be chosen again |
 | Stratified sample | Sample separately from each group |
+| Cluster sample | Pick whole groups at random and use every record in them |
 | Progressive sampling | Grow the sample until accuracy stops improving |
 
 ## Common Mistakes
 
 - Sampling at random from highly imbalanced data and ending up with almost none of the rare class.
+- Confusing stratified with cluster sampling. Stratified takes some records from every group; cluster takes every record from some groups.
 - Aggregating at the wrong level and hiding the pattern you were looking for.
 - Summing attributes that aren't additive (summing temperatures, averaging counts across unequal periods).
 - Assuming a large sample is automatically representative. A huge sample from a biased source is still biased.
