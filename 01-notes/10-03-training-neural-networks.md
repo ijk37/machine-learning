@@ -153,9 +153,11 @@ For small tabular datasets, a well-tuned tree, logistic regression, or Naive Bay
 
 > **Exercises:** [10 · Neural Networks & Deep Learning exercises](../02-exercises/10-neural-networks-exe.md)
 >
+> **Quiz:** [Module 10 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=10)
+>
 > **Project:** [11 · Neural Network from Scratch](../04-projects/11-neural-network-from-scratch/README.md)
 
 ---
 
-⬅️ Previous: [10-02: Multilayer Networks & Backpropagation](10-02-multilayer-networks-and-backprop.md)
+⬅️ Previous: [10-02: Multilayer Networks & Backpropagation](10-02-multilayer-networks-and-backprop.md)  
 ➡️ Next: [10-04: Deep Learning](10-04-deep-learning.md)

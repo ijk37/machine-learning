@@ -150,9 +150,11 @@ If you normalize before splitting, the test set's values have influenced the tra
 
 > **Exercises:** [03 · Data Preprocessing exercises](../02-exercises/03-preprocessing-exe.md)
 >
+> **Quiz:** [Module 03 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=03)
+>
 > **Project:** [02 · Preprocessing Toolkit](../04-projects/02-preprocessing-toolkit/README.md)
 
 ---
 
-⬅️ Previous: [03-02: Discretization & Encoding](03-02-discretization-and-encoding.md)
+⬅️ Previous: [03-02: Discretization & Encoding](03-02-discretization-and-encoding.md)  
 ➡️ Next: [03-04: Dimensionality Reduction & Feature Selection](03-04-dimensionality-and-feature-selection.md)

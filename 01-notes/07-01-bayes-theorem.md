@@ -145,8 +145,10 @@ Two ways out:
 ---
 
 > **Exercises:** [07 · Bayes & Nearest Neighbors exercises](../02-exercises/07-bayes-knn-exe.md)
+>
+> **Quiz:** [Module 07 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=07)
 
 ---
 
-⬅️ Previous: [06-04: Trees in Practice](06-04-trees-in-practice.md)
+⬅️ Previous: [06-04: Trees in Practice](06-04-trees-in-practice.md)  
 ➡️ Next: [07-02: Naive Bayes in Practice](07-02-naive-bayes.md)

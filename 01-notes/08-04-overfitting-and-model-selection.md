@@ -163,9 +163,11 @@ An information-theoretic version of the same idea: the best model minimizes **co
 
 > **Exercises:** [08 · Evaluation & Overfitting exercises](../02-exercises/08-evaluation-exe.md)
 >
+> **Quiz:** [Module 08 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=08)
+>
 > **Project:** [08 · Evaluation Lab](../04-projects/08-evaluation-lab/README.md)
 
 ---
 
-⬅️ Previous: [08-03: Holdout & Cross-Validation](08-03-holdout-and-cross-validation.md)
+⬅️ Previous: [08-03: Holdout & Cross-Validation](08-03-holdout-and-cross-validation.md)  
 ➡️ Next: [09-01: Simple & Multiple Linear Regression](09-01-linear-regression.md)

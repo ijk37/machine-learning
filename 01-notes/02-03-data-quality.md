@@ -163,9 +163,11 @@ A scale that always reads 0.5 kg heavy is precise but biased. Averaging more rea
 
 > **Exercises:** [02 · Data & Data Quality exercises](../02-exercises/02-data-exe.md)
 >
+> **Quiz:** [Module 02 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=02)
+>
 > **Project:** [01 · Data Quality Profiler](../04-projects/01-data-quality-profiler/README.md)
 
 ---
 
-⬅️ Previous: [02-02: Types of Data Sets](02-02-types-of-data-sets.md)
+⬅️ Previous: [02-02: Types of Data Sets](02-02-types-of-data-sets.md)  
 ➡️ Next: [03-01: Aggregation & Sampling](03-01-aggregation-and-sampling.md)

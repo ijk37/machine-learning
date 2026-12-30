@@ -129,8 +129,10 @@ A single well-chosen feature can beat a more powerful algorithm. Deep learning (
 ---
 
 > **Exercises:** [03 · Data Preprocessing exercises](../02-exercises/03-preprocessing-exe.md)
+>
+> **Quiz:** [Module 03 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=03)
 
 ---
 
-⬅️ Previous: [03-03: Normalization & Transformation](03-03-normalization-and-transformation.md)
+⬅️ Previous: [03-03: Normalization & Transformation](03-03-normalization-and-transformation.md)  
 ➡️ Next: [04-01: Distance Measures](04-01-distance-measures.md)

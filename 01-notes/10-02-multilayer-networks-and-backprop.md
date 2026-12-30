@@ -186,9 +186,11 @@ Running the forward pass again with the new weights gives y ≈ 0.656 and loss �
 
 > **Exercises:** [10 · Neural Networks & Deep Learning exercises](../02-exercises/10-neural-networks-exe.md)
 >
+> **Quiz:** [Module 10 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=10)
+>
 > **Project:** [11 · Neural Network from Scratch](../04-projects/11-neural-network-from-scratch/README.md)
 
 ---
 
-⬅️ Previous: [10-01: Neurons & Perceptrons](10-01-neurons-and-perceptrons.md)
+⬅️ Previous: [10-01: Neurons & Perceptrons](10-01-neurons-and-perceptrons.md)  
 ➡️ Next: [10-03: Training Neural Networks](10-03-training-neural-networks.md)

@@ -103,7 +103,7 @@ Stack the records into a matrix **X** with a leading column of 1s (for the inter
 ```text
      ┌ 1  x₁₁  x₁₂ ... x₁d ┐         ┌ y₁ ┐         ┌ w₀ ┐
 X =  │ 1  x₂₁  x₂₂ ... x₂d │    y =  │ y₂ │    w =  │ w₁ │      ŷ = X w
-     │ ⋮                  │         │ ⋮  │         │ ⋮  │
+     │ ⋮                   │         │ ⋮  │         │ ⋮  │
      └ 1  xₙ₁  xₙ₂ ... xₙd ┘         └ yₙ ┘         └ w_d┘
 ```
 
@@ -157,9 +157,11 @@ Linear in the **weights** is what matters: `ŷ = w₀ + w₁x + w₂x²` is stil
 
 > **Exercises:** [09 · Regression & Linear Models exercises](../02-exercises/09-regression-linear-models-exe.md)
 >
+> **Quiz:** [Module 09 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09)
+>
 > **Project:** [09 · Linear Regression Lab](../04-projects/09-linear-regression-lab/README.md)
 
 ---
 
-⬅️ Previous: [08-04: Overfitting & Model Selection](08-04-overfitting-and-model-selection.md)
+⬅️ Previous: [08-04: Overfitting & Model Selection](08-04-overfitting-and-model-selection.md)  
 ➡️ Next: [09-02: Gradient Descent](09-02-gradient-descent.md)

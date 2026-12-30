@@ -126,9 +126,11 @@ Weights let you say which attributes matter more for your problem: `Σ wₖ sₖ
 
 > **Exercises:** [04 · Similarity & Distance exercises](../02-exercises/04-similarity-exe.md)
 >
+> **Quiz:** [Module 04 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=04)
+>
 > **Project:** [03 · Similarity Search](../04-projects/03-similarity-search/README.md)
 
 ---
 
-⬅️ Previous: [04-02: Similarity: Binary, Sets & Vectors](04-02-similarity-measures.md)
+⬅️ Previous: [04-02: Similarity: Binary, Sets & Vectors](04-02-similarity-measures.md)  
 ➡️ Next: [05-01: The Classification Task](05-01-classification-task.md)

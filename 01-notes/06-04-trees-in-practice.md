@@ -139,9 +139,11 @@ Two widely used extensions combine many trees to fix the instability and greedy-
 
 > **Exercises:** [06 · Decision Trees exercises](../02-exercises/06-decision-trees-exe.md)
 >
+> **Quiz:** [Module 06 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=06)
+>
 > **Project:** [05 · Decision Tree from Scratch](../04-projects/05-decision-tree-from-scratch/README.md)
 
 ---
 
-⬅️ Previous: [06-03: Gain, Gain Ratio & Gini Split](06-03-choosing-the-best-split.md)
+⬅️ Previous: [06-03: Gain, Gain Ratio & Gini Split](06-03-choosing-the-best-split.md)  
 ➡️ Next: [07-01: Bayes' Theorem for Classification](07-01-bayes-theorem.md)

@@ -146,9 +146,11 @@ Rule-based classifiers are popular wherever decisions must be justified: credit,
 
 > **Exercises:** [05 · Rule-Based Classification exercises](../02-exercises/05-rule-based-exe.md)
 >
+> **Quiz:** [Module 05 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=05)
+>
 > **Project:** [04 · Rule Learner](../04-projects/04-rule-learner/README.md)
 
 ---
 
-⬅️ Previous: [05-01: The Classification Task](05-01-classification-task.md)
+⬅️ Previous: [05-01: The Classification Task](05-01-classification-task.md)  
 ➡️ Next: [05-03: Learning Rules: Sequential Covering & RIPPER](05-03-learning-rules.md)

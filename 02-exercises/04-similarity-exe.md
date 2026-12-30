@@ -1,6 +1,8 @@
 # 04 · Exercises: Similarity & Distance
 
 > **Notes reference:** [04-01](../01-notes/04-01-distance-measures.md) · [04-02](../01-notes/04-02-similarity-measures.md) · [04-03](../01-notes/04-03-choosing-a-proximity-measure.md)
+>
+> **Quiz:** [Module 04 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=04)
 
 ---
 
@@ -196,5 +198,5 @@ If the newsletter attribute were treated as **asymmetric** (only "yes" counts), 
 
 ---
 
-⬅️ Previous: [03 · Exercises: Data Preprocessing](03-preprocessing-exe.md)
+⬅️ Previous: [03 · Exercises: Data Preprocessing](03-preprocessing-exe.md)  
 ➡️ Next: [05 · Exercises: Rule-Based Classification](05-rule-based-exe.md)

@@ -142,8 +142,10 @@ Some attributes can be read more than one way. Say which reading you're using an
 ---
 
 > **Exercises:** [02 · Data & Data Quality exercises](../02-exercises/02-data-exe.md)
+>
+> **Quiz:** [Module 02 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=02)
 
 ---
 
-⬅️ Previous: [01-03: The Data Mining Process & Ethics](01-03-process-and-ethics.md)
+⬅️ Previous: [01-03: The Data Mining Process & Ethics](01-03-process-and-ethics.md)  
 ➡️ Next: [02-02: Types of Data Sets](02-02-types-of-data-sets.md)

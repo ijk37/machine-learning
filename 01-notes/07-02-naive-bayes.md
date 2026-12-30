@@ -193,9 +193,11 @@ Naive Bayes handles them naturally:
 
 > **Exercises:** [07 · Bayes & Nearest Neighbors exercises](../02-exercises/07-bayes-knn-exe.md)
 >
+> **Quiz:** [Module 07 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=07)
+>
 > **Project:** [06 · Naive Bayes Spam Filter](../04-projects/06-naive-bayes-spam-filter/README.md)
 
 ---
 
-⬅️ Previous: [07-01: Bayes' Theorem for Classification](07-01-bayes-theorem.md)
+⬅️ Previous: [07-01: Bayes' Theorem for Classification](07-01-bayes-theorem.md)  
 ➡️ Next: [07-03: k-Nearest Neighbors](07-03-k-nearest-neighbors.md)

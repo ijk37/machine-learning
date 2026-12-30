@@ -138,8 +138,10 @@ accuracy
 ---
 
 > **Exercises:** [03 · Data Preprocessing exercises](../02-exercises/03-preprocessing-exe.md)
+>
+> **Quiz:** [Module 03 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=03)
 
 ---
 
-⬅️ Previous: [02-03: Data Quality](02-03-data-quality.md)
+⬅️ Previous: [02-03: Data Quality](02-03-data-quality.md)  
 ➡️ Next: [03-02: Discretization & Encoding](03-02-discretization-and-encoding.md)

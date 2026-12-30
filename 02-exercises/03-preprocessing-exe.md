@@ -1,6 +1,8 @@
 # 03 · Exercises: Data Preprocessing
 
 > **Notes reference:** [03-01](../01-notes/03-01-aggregation-and-sampling.md) · [03-02](../01-notes/03-02-discretization-and-encoding.md) · [03-03](../01-notes/03-03-normalization-and-transformation.md) · [03-04](../01-notes/03-04-dimensionality-and-feature-selection.md)
+>
+> **Quiz:** [Module 03 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=03)
 
 ---
 
@@ -194,5 +196,5 @@ Every value now lies in (−1, 1), and the transformation is easy to reverse (mu
 
 ---
 
-⬅️ Previous: [02 · Exercises: Data & Data Quality](02-data-exe.md)
+⬅️ Previous: [02 · Exercises: Data & Data Quality](02-data-exe.md)  
 ➡️ Next: [04 · Exercises: Similarity & Distance](04-similarity-exe.md)

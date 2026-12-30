@@ -134,8 +134,10 @@ Every classifier divides the attribute space into regions, one per class. The bo
 ---
 
 > **Exercises:** [05 · Rule-Based Classification exercises](../02-exercises/05-rule-based-exe.md)
+>
+> **Quiz:** [Module 05 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=05)
 
 ---
 
-⬅️ Previous: [04-03: Choosing a Proximity Measure](04-03-choosing-a-proximity-measure.md)
+⬅️ Previous: [04-03: Choosing a Proximity Measure](04-03-choosing-a-proximity-measure.md)  
 ➡️ Next: [05-02: Rule-Based Classifiers](05-02-rule-based-classifiers.md)

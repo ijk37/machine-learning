@@ -149,8 +149,10 @@ The maximum possible entropy for 3 classes is log₂ 3 ≈ 1.585, reached at (�
 ---
 
 > **Exercises:** [06 · Decision Trees exercises](../02-exercises/06-decision-trees-exe.md)
+>
+> **Quiz:** [Module 06 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=06)
 
 ---
 
-⬅️ Previous: [06-01: Hunt's Algorithm & Test Conditions](06-01-hunts-algorithm-and-splits.md)
+⬅️ Previous: [06-01: Hunt's Algorithm & Test Conditions](06-01-hunts-algorithm-and-splits.md)  
 ➡️ Next: [06-03: Gain, Gain Ratio & Gini Split](06-03-choosing-the-best-split.md)

@@ -9,7 +9,7 @@ Artificial neural networks (ANNs) build complicated functions out of a very simp
 ```text
         dendrites                cell body (soma)             axon            synapses
    ──────╲                      ┌─────────────┐
-   ───────●─────────────────────►│  sum inputs │───────────────────────────►  to other
+   ───────●────────────────────►│  sum inputs │───────────────────────────►  to other
    ──────╱  receive signals      │  fire if    │   carries the output         neurons
             from other neurons   │  above a    │
                                  │  threshold  │
@@ -190,9 +190,11 @@ A single neuron with a sigmoid activation and cross-entropy loss **is** logistic
 
 > **Exercises:** [10 · Neural Networks & Deep Learning exercises](../02-exercises/10-neural-networks-exe.md)
 >
+> **Quiz:** [Module 10 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=10)
+>
 > **Project:** [11 · Neural Network from Scratch](../04-projects/11-neural-network-from-scratch/README.md)
 
 ---
 
-⬅️ Previous: [09-05: Logistic Regression](09-05-logistic-regression.md)
+⬅️ Previous: [09-05: Logistic Regression](09-05-logistic-regression.md)  
 ➡️ Next: [10-02: Multilayer Networks & Backpropagation](10-02-multilayer-networks-and-backprop.md)

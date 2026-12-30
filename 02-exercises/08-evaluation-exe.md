@@ -1,6 +1,8 @@
 # 08 · Exercises: Evaluation & Overfitting
 
 > **Notes reference:** [08-01](../01-notes/08-01-confusion-matrix-and-metrics.md) · [08-02](../01-notes/08-02-roc-and-cost-sensitive.md) · [08-03](../01-notes/08-03-holdout-and-cross-validation.md) · [08-04](../01-notes/08-04-overfitting-and-model-selection.md)
+>
+> **Quiz:** [Module 08 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=08)
 
 ---
 
@@ -212,5 +214,5 @@ Trees of increasing size are grown on a training set and checked on a validation
 
 ---
 
-⬅️ Previous: [07 · Exercises: Bayes & Nearest Neighbors](07-bayes-knn-exe.md)
+⬅️ Previous: [07 · Exercises: Bayes & Nearest Neighbors](07-bayes-knn-exe.md)  
 ➡️ Next: [09 · Exercises: Regression & Linear Models](09-regression-linear-models-exe.md)

@@ -20,9 +20,9 @@ You can't measure generalization error directly (it's defined over all future da
 Split the labeled data once:
 
 ```text
- ┌──────────────────────────────────────┬──────────────────┐
+ ┌──────────────────────────────────────┬───────────────────┐
  │        training set (≈ 2/3)          │  test set (≈ 1/3) │
- └──────────────────────────────────────┴──────────────────┘
+ └──────────────────────────────────────┴───────────────────┘
         build the model here                 measure here
 ```
 
@@ -162,9 +162,11 @@ Apply resampling **inside** the training folds only. If you oversample before sp
 
 > **Exercises:** [08 · Evaluation & Overfitting exercises](../02-exercises/08-evaluation-exe.md)
 >
+> **Quiz:** [Module 08 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=08)
+>
 > **Project:** [08 · Evaluation Lab](../04-projects/08-evaluation-lab/README.md)
 
 ---
 
-⬅️ Previous: [08-02: ROC Curves, AUC & Costs](08-02-roc-and-cost-sensitive.md)
+⬅️ Previous: [08-02: ROC Curves, AUC & Costs](08-02-roc-and-cost-sensitive.md)  
 ➡️ Next: [08-04: Overfitting & Model Selection](08-04-overfitting-and-model-selection.md)

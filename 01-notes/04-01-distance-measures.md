@@ -140,9 +140,11 @@ If the attributes are uncorrelated and standardized, it reduces to Euclidean dis
 
 > **Exercises:** [04 · Similarity & Distance exercises](../02-exercises/04-similarity-exe.md)
 >
+> **Quiz:** [Module 04 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=04)
+>
 > **Project:** [03 · Similarity Search](../04-projects/03-similarity-search/README.md)
 
 ---
 
-⬅️ Previous: [03-04: Dimensionality Reduction & Feature Selection](03-04-dimensionality-and-feature-selection.md)
+⬅️ Previous: [03-04: Dimensionality Reduction & Feature Selection](03-04-dimensionality-and-feature-selection.md)  
 ➡️ Next: [04-02: Similarity: Binary, Sets & Vectors](04-02-similarity-measures.md)

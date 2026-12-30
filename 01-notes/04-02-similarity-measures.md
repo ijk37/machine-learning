@@ -173,9 +173,11 @@ Correlation is most often used between **attributes** (to find redundant ones, [
 
 > **Exercises:** [04 · Similarity & Distance exercises](../02-exercises/04-similarity-exe.md)
 >
+> **Quiz:** [Module 04 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=04)
+>
 > **Project:** [03 · Similarity Search](../04-projects/03-similarity-search/README.md)
 
 ---
 
-⬅️ Previous: [04-01: Distance Measures](04-01-distance-measures.md)
+⬅️ Previous: [04-01: Distance Measures](04-01-distance-measures.md)  
 ➡️ Next: [04-03: Choosing a Proximity Measure](04-03-choosing-a-proximity-measure.md)

@@ -1,6 +1,8 @@
 # 07 · Exercises: Bayes & Nearest Neighbors
 
 > **Notes reference:** [07-01](../01-notes/07-01-bayes-theorem.md) · [07-02](../01-notes/07-02-naive-bayes.md) · [07-03](../01-notes/07-03-k-nearest-neighbors.md)
+>
+> **Quiz:** [Module 07 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=07)
 
 ---
 
@@ -218,5 +220,5 @@ Answer briefly.
 
 ---
 
-⬅️ Previous: [06 · Exercises: Decision Trees](06-decision-trees-exe.md)
+⬅️ Previous: [06 · Exercises: Decision Trees](06-decision-trees-exe.md)  
 ➡️ Next: [08 · Exercises: Evaluation & Overfitting](08-evaluation-exe.md)

@@ -153,9 +153,11 @@ Train one linear function per class (target 1 for that class, 0 or −1 for the 
 
 > **Exercises:** [09 · Regression & Linear Models exercises](../02-exercises/09-regression-linear-models-exe.md)
 >
+> **Quiz:** [Module 09 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09)
+>
 > **Project:** [10 · Perceptron & Logistic Regression](../04-projects/10-perceptron-and-logistic-regression/README.md)
 
 ---
 
-⬅️ Previous: [09-03: Evaluating Regression](09-03-evaluating-regression.md)
+⬅️ Previous: [09-03: Evaluating Regression](09-03-evaluating-regression.md)  
 ➡️ Next: [09-05: Logistic Regression](09-05-logistic-regression.md)

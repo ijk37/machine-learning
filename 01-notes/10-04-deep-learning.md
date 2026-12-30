@@ -166,9 +166,11 @@ All of them are trained with the same machinery from this module: a loss, backpr
 
 > **Exercises:** [10 · Neural Networks & Deep Learning exercises](../02-exercises/10-neural-networks-exe.md)
 >
+> **Quiz:** [Module 10 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=10)
+>
 > **Project:** [11 · Neural Network from Scratch](../04-projects/11-neural-network-from-scratch/README.md)
 
 ---
 
-⬅️ Previous: [10-03: Training Neural Networks](10-03-training-neural-networks.md)
+⬅️ Previous: [10-03: Training Neural Networks](10-03-training-neural-networks.md)  
 ➡️ Next: [All notes](README.md)

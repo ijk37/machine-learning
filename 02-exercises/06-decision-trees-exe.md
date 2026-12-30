@@ -1,6 +1,8 @@
 # 06 · Exercises: Decision Trees
 
 > **Notes reference:** [06-01](../01-notes/06-01-hunts-algorithm-and-splits.md) · [06-02](../01-notes/06-02-impurity-measures.md) · [06-03](../01-notes/06-03-choosing-the-best-split.md) · [06-04](../01-notes/06-04-trees-in-practice.md)
+>
+> **Quiz:** [Module 06 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=06)
 
 ---
 
@@ -232,5 +234,5 @@ The 3-way split has the lowest impurity, and that's always true: merging branche
 
 ---
 
-⬅️ Previous: [05 · Exercises: Rule-Based Classification](05-rule-based-exe.md)
+⬅️ Previous: [05 · Exercises: Rule-Based Classification](05-rule-based-exe.md)  
 ➡️ Next: [07 · Exercises: Bayes & Nearest Neighbors](07-bayes-knn-exe.md)

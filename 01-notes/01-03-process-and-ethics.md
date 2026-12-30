@@ -112,8 +112,10 @@ Results should carry **caveats**: the conditions and limitations under which the
 ---
 
 > **Exercises:** [01 · Foundations exercises](../02-exercises/01-foundations-exe.md)
+>
+> **Quiz:** [Module 01 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=01)
 
 ---
 
-⬅️ Previous: [01-02: Data Mining Tasks](01-02-data-mining-tasks.md)
+⬅️ Previous: [01-02: Data Mining Tasks](01-02-data-mining-tasks.md)  
 ➡️ Next: [02-01: Attributes & Measurement Scales](02-01-attributes-and-scales.md)

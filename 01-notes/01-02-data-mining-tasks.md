@@ -73,6 +73,9 @@ Find records that are **very different** from the rest.
 
 Here the outliers are the point of the analysis, not noise to be removed (see [02-03](02-03-data-quality.md)).
 
+> [!NOTE]
+> This course teaches classification and regression in depth. Clustering, association analysis and anomaly detection are introduced here so you can recognize them, but their algorithms aren't covered in later modules.
+
 ---
 
 ## Supervised vs. Unsupervised Learning
@@ -153,8 +156,10 @@ One more distinction you'll use when comparing classifiers:
 ---
 
 > **Exercises:** [01 · Foundations exercises](../02-exercises/01-foundations-exe.md)
+>
+> **Quiz:** [Module 01 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=01)
 
 ---
 
-⬅️ Previous: [01-01: What Is Data Mining?](01-01-what-is-data-mining.md)
+⬅️ Previous: [01-01: What Is Data Mining?](01-01-what-is-data-mining.md)  
 ➡️ Next: [01-03: The Data Mining Process & Ethics](01-03-process-and-ethics.md)

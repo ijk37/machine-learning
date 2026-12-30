@@ -133,8 +133,10 @@ The same raw data can often be represented several ways. Choose the one that mat
 ---
 
 > **Exercises:** [02 · Data & Data Quality exercises](../02-exercises/02-data-exe.md)
+>
+> **Quiz:** [Module 02 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=02)
 
 ---
 
-⬅️ Previous: [02-01: Attributes & Measurement Scales](02-01-attributes-and-scales.md)
+⬅️ Previous: [02-01: Attributes & Measurement Scales](02-01-attributes-and-scales.md)  
 ➡️ Next: [02-03: Data Quality](02-03-data-quality.md)

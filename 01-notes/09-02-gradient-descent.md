@@ -144,9 +144,11 @@ An **epoch** is one full pass through the training data. [10-04](10-04-deep-lear
 
 > **Exercises:** [09 · Regression & Linear Models exercises](../02-exercises/09-regression-linear-models-exe.md)
 >
+> **Quiz:** [Module 09 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09)
+>
 > **Project:** [09 · Linear Regression Lab](../04-projects/09-linear-regression-lab/README.md)
 
 ---
 
-⬅️ Previous: [09-01: Simple & Multiple Linear Regression](09-01-linear-regression.md)
+⬅️ Previous: [09-01: Simple & Multiple Linear Regression](09-01-linear-regression.md)  
 ➡️ Next: [09-03: Evaluating Regression](09-03-evaluating-regression.md)

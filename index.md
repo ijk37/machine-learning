@@ -5,9 +5,11 @@ hide:
 
 # Machine Learning
 
-A complete, general-purpose course in **data mining and machine learning** that runs from **raw data to neural networks**. It starts with what data is and how to clean, transform and compare it. It then builds the classic classifiers (rules, decision trees, Naive Bayes, k-nearest neighbors) and shows how to evaluate any model honestly. It finishes with the models built from weighted sums: linear and logistic regression, the perceptron, and neural networks trained by backpropagation. Every module comes with worked numbers checked by computation, exercises with full solutions, and a quiz, and twelve hands-on projects build each algorithm from scratch in plain Python.
+Learn **data mining and machine learning** from **raw data to neural networks**: 36 lessons with worked numbers, exercises with full solutions, a quiz for every module, and 12 projects that build the algorithms from scratch in plain Python.
 
-It's built to be used in more than one way: on your own, as a full course or a few modules within one, for training analysts, or as a refresher and reference. It assumes high-school algebra and a little Python; the few ideas it borrows from probability, calculus and linear algebra are introduced where they're used.
+You need high-school algebra and a little Python. Ideas from probability, calculus and linear algebra are introduced where they're used.
+
+[Start with lesson 1: What Is Data Mining?](01-notes/01-01-what-is-data-mining.md){ .md-button .md-button--primary }
 
 <div class="ml-hero-grid" markdown>
 
@@ -22,6 +24,12 @@ It's built to be used in more than one way: on your own, as a full course or a f
 [:octicons-archive-16: Resources](05-resources/README.md){ .ml-card .ml-card-resources }
 
 </div>
+
+## What You'll Learn
+
+1. **Data:** what it is, and how to clean, transform and compare it.
+2. **Classification:** rules, decision trees, Naive Bayes and k-nearest neighbors, and how to evaluate any model honestly.
+3. **Models built from weighted sums:** linear and logistic regression, the perceptron, and neural networks trained by backpropagation.
 
 ## Learning Flow
 
@@ -41,18 +49,18 @@ It's built to be used in more than one way: on your own, as a full course or a f
 
 ## Modules
 
-| # | Part | Module | Covers | Start |
+| # | Part | Module | Covers | Start and practice |
 | --- | --- | --- | --- | --- |
-| 01 | <span class="ml-part ml-part-data">Data</span> | **Foundations of Data Mining** | Definitions, the main tasks, supervised vs unsupervised learning, the CRISP-DM process, ethics and re-identification | [What Is Data Mining?](01-notes/01-01-what-is-data-mining.md) |
-| 02 | <span class="ml-part ml-part-data">Data</span> | **Data & Data Quality** | Attribute types and scales, kinds of data sets, noise, outliers, missing values, duplicates | [Attributes & Scales](01-notes/02-01-attributes-and-scales.md) |
-| 03 | <span class="ml-part ml-part-data">Data</span> | **Data Preprocessing** | Sampling, binning and entropy-based discretization, encoding, normalization, leakage, feature selection, PCA | [Aggregation & Sampling](01-notes/03-01-aggregation-and-sampling.md) |
-| 04 | <span class="ml-part ml-part-data">Data</span> | **Similarity & Distance** | Minkowski distances, SMC, Jaccard, cosine, correlation, mixed attribute types | [Distance Measures](01-notes/04-01-distance-measures.md) |
-| 05 | <span class="ml-part ml-part-class">Classification</span> | **Rule-Based Classification** | The classification task, ZeroR, rule coverage and accuracy, 1R, sequential covering, FOIL, RIPPER | [The Classification Task](01-notes/05-01-classification-task.md) |
-| 06 | <span class="ml-part ml-part-class">Classification</span> | **Decision Trees** | Hunt's algorithm, entropy and Gini, information gain and gain ratio, continuous splits, pruning | [Hunt's Algorithm](01-notes/06-01-hunts-algorithm-and-splits.md) |
-| 07 | <span class="ml-part ml-part-class">Classification</span> | **Bayes & Nearest Neighbors** | Bayes' theorem, Naive Bayes with smoothing, Gaussian likelihoods, k-NN, scaling, k-d trees | [Bayes' Theorem](01-notes/07-01-bayes-theorem.md) |
-| 08 | <span class="ml-part ml-part-class">Classification</span> | **Evaluation & Overfitting** | Confusion matrices, precision and recall, ROC and AUC, costs, cross-validation, nested CV, overfitting | [Confusion Matrix & Metrics](01-notes/08-01-confusion-matrix-and-metrics.md) |
-| 09 | <span class="ml-part ml-part-models">Models</span> | **Regression & Linear Models** | Least squares, gradient descent, regression metrics, linear discriminants, the perceptron, logistic regression | [Linear Regression](01-notes/09-01-linear-regression.md) |
-| 10 | <span class="ml-part ml-part-models">Models</span> | **Neural Networks & Deep Learning** | Neurons and XOR, multilayer networks, backpropagation, training practice, dropout and early stopping, CNNs to transformers | [Neurons & Perceptrons](01-notes/10-01-neurons-and-perceptrons.md) |
+| 01 | <span class="ml-part ml-part-data">Data</span> | **Foundations of Data Mining** | Definitions, the main tasks, supervised vs unsupervised learning, the CRISP-DM process, ethics and re-identification | [What Is Data Mining?](01-notes/01-01-what-is-data-mining.md)<br>[Exercises](02-exercises/01-foundations-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=01) |
+| 02 | <span class="ml-part ml-part-data">Data</span> | **Data & Data Quality** | Attribute types and scales, kinds of data sets, noise, outliers, missing values, duplicates | [Attributes & Scales](01-notes/02-01-attributes-and-scales.md)<br>[Exercises](02-exercises/02-data-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=02) |
+| 03 | <span class="ml-part ml-part-data">Data</span> | **Data Preprocessing** | Sampling, binning and entropy-based discretization, encoding, normalization, leakage, feature selection, PCA | [Aggregation & Sampling](01-notes/03-01-aggregation-and-sampling.md)<br>[Exercises](02-exercises/03-preprocessing-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=03) |
+| 04 | <span class="ml-part ml-part-data">Data</span> | **Similarity & Distance** | Minkowski distances, SMC, Jaccard, cosine, correlation, mixed attribute types | [Distance Measures](01-notes/04-01-distance-measures.md)<br>[Exercises](02-exercises/04-similarity-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=04) |
+| 05 | <span class="ml-part ml-part-class">Classification</span> | **Rule-Based Classification** | The classification task, ZeroR, rule coverage and accuracy, 1R, sequential covering, FOIL, RIPPER | [The Classification Task](01-notes/05-01-classification-task.md)<br>[Exercises](02-exercises/05-rule-based-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=05) |
+| 06 | <span class="ml-part ml-part-class">Classification</span> | **Decision Trees** | Hunt's algorithm, entropy and Gini, information gain and gain ratio, continuous splits, pruning | [Hunt's Algorithm](01-notes/06-01-hunts-algorithm-and-splits.md)<br>[Exercises](02-exercises/06-decision-trees-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=06) |
+| 07 | <span class="ml-part ml-part-class">Classification</span> | **Bayes & Nearest Neighbors** | Bayes' theorem, Naive Bayes with smoothing, Gaussian likelihoods, k-NN, scaling, k-d trees | [Bayes' Theorem](01-notes/07-01-bayes-theorem.md)<br>[Exercises](02-exercises/07-bayes-knn-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=07) |
+| 08 | <span class="ml-part ml-part-class">Classification</span> | **Evaluation & Overfitting** | Confusion matrices, precision and recall, ROC and AUC, costs, cross-validation, nested CV, overfitting | [Confusion Matrix & Metrics](01-notes/08-01-confusion-matrix-and-metrics.md)<br>[Exercises](02-exercises/08-evaluation-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=08) |
+| 09 | <span class="ml-part ml-part-models">Models</span> | **Regression & Linear Models** | Least squares, gradient descent, regression metrics, linear discriminants, the perceptron, logistic regression | [Linear Regression](01-notes/09-01-linear-regression.md)<br>[Exercises](02-exercises/09-regression-linear-models-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09) |
+| 10 | <span class="ml-part ml-part-models">Models</span> | **Neural Networks & Deep Learning** | Neurons and XOR, multilayer networks, backpropagation, training practice, dropout and early stopping, CNNs to transformers | [Neurons & Perceptrons](01-notes/10-01-neurons-and-perceptrons.md)<br>[Exercises](02-exercises/10-neural-networks-exe.md) · [Quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=10) |
 
 ## Twelve Hands-On Projects
 

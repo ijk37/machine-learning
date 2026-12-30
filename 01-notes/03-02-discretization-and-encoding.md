@@ -159,9 +159,11 @@ For ordinal attributes, the order *is* real information, so you can map values t
 
 > **Exercises:** [03 · Data Preprocessing exercises](../02-exercises/03-preprocessing-exe.md)
 >
+> **Quiz:** [Module 03 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=03)
+>
 > **Project:** [02 · Preprocessing Toolkit](../04-projects/02-preprocessing-toolkit/README.md)
 
 ---
 
-⬅️ Previous: [03-01: Aggregation & Sampling](03-01-aggregation-and-sampling.md)
+⬅️ Previous: [03-01: Aggregation & Sampling](03-01-aggregation-and-sampling.md)  
 ➡️ Next: [03-03: Normalization & Transformation](03-03-normalization-and-transformation.md)

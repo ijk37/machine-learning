@@ -169,9 +169,11 @@ k-NN also works for **regression**: predict the average (or distance-weighted av
 
 > **Exercises:** [07 · Bayes & Nearest Neighbors exercises](../02-exercises/07-bayes-knn-exe.md)
 >
+> **Quiz:** [Module 07 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=07)
+>
 > **Project:** [07 · k-NN & Choosing k](../04-projects/07-knn-and-choosing-k/README.md)
 
 ---
 
-⬅️ Previous: [07-02: Naive Bayes in Practice](07-02-naive-bayes.md)
+⬅️ Previous: [07-02: Naive Bayes in Practice](07-02-naive-bayes.md)  
 ➡️ Next: [08-01: Confusion Matrix & Metrics](08-01-confusion-matrix-and-metrics.md)

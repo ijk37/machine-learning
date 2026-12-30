@@ -1,6 +1,8 @@
 # 10 · Exercises: Neural Networks & Deep Learning
 
 > **Notes reference:** [10-01](../01-notes/10-01-neurons-and-perceptrons.md) · [10-02](../01-notes/10-02-multilayer-networks-and-backprop.md) · [10-03](../01-notes/10-03-training-neural-networks.md) · [10-04](../01-notes/10-04-deep-learning.md)
+>
+> **Quiz:** [Module 10 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=10)
 
 ---
 
@@ -228,5 +230,5 @@ The probabilities always sum to 1. Each loss depends only on the probability giv
 
 ---
 
-⬅️ Previous: [09 · Exercises: Regression & Linear Models](09-regression-linear-models-exe.md)
+⬅️ Previous: [09 · Exercises: Regression & Linear Models](09-regression-linear-models-exe.md)  
 ➡️ Next: [All exercise sets](README.md)

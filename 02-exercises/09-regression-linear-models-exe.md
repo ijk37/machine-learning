@@ -1,6 +1,8 @@
 # 09 · Exercises: Regression & Linear Models
 
 > **Notes reference:** [09-01](../01-notes/09-01-linear-regression.md) · [09-02](../01-notes/09-02-gradient-descent.md) · [09-03](../01-notes/09-03-evaluating-regression.md) · [09-04](../01-notes/09-04-linear-discriminants-and-perceptron.md) · [09-05](../01-notes/09-05-logistic-regression.md)
+>
+> **Quiz:** [Module 09 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09)
 
 ---
 
@@ -244,5 +246,5 @@ Answer briefly.
 
 ---
 
-⬅️ Previous: [08 · Exercises: Evaluation & Overfitting](08-evaluation-exe.md)
+⬅️ Previous: [08 · Exercises: Evaluation & Overfitting](08-evaluation-exe.md)  
 ➡️ Next: [10 · Exercises: Neural Networks & Deep Learning](10-neural-networks-exe.md)

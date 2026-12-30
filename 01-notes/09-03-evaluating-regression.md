@@ -146,9 +146,11 @@ Everything in Module 08 applies to regression: training error is optimistic, so 
 
 > **Exercises:** [09 · Regression & Linear Models exercises](../02-exercises/09-regression-linear-models-exe.md)
 >
+> **Quiz:** [Module 09 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09)
+>
 > **Project:** [09 · Linear Regression Lab](../04-projects/09-linear-regression-lab/README.md)
 
 ---
 
-⬅️ Previous: [09-02: Gradient Descent](09-02-gradient-descent.md)
+⬅️ Previous: [09-02: Gradient Descent](09-02-gradient-descent.md)  
 ➡️ Next: [09-04: Linear Discriminants & the Perceptron](09-04-linear-discriminants-and-perceptron.md)

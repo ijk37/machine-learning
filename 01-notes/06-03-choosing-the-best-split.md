@@ -181,9 +181,11 @@ The best test is **Tenure ≤ 13** (gain 0.610), which beats every categorical a
 
 > **Exercises:** [06 · Decision Trees exercises](../02-exercises/06-decision-trees-exe.md)
 >
+> **Quiz:** [Module 06 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=06)
+>
 > **Project:** [05 · Decision Tree from Scratch](../04-projects/05-decision-tree-from-scratch/README.md)
 
 ---
 
-⬅️ Previous: [06-02: Impurity: Entropy, Gini & Error](06-02-impurity-measures.md)
+⬅️ Previous: [06-02: Impurity: Entropy, Gini & Error](06-02-impurity-measures.md)  
 ➡️ Next: [06-04: Trees in Practice](06-04-trees-in-practice.md)

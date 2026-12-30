@@ -20,6 +20,11 @@
   --md-typeset-a-color: #3B4BA8;     /* indigo links on light backgrounds */
 }
 
+/* Material sets the link color on the scheme element, so :root alone loses */
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: #3B4BA8;
+}
+
 [data-md-color-scheme="slate"] {
   --ml-border: rgba(255, 255, 255, 0.16);
   --md-primary-fg-color: #9B1B5F;
@@ -79,13 +84,20 @@
   border-radius: 0.25rem;
 }
 
+/* Diagrams and worked numbers: the JetBrains Mono web font has no box-drawing
+   characters, so the browser mixes in a second font and the lines drift apart.
+   Use system fonts that cover them at one width. */
+.md-typeset .language-text code {
+  font-family: Consolas, Menlo, "DejaVu Sans Mono", "Liberation Mono", monospace;
+}
+
 .md-typeset .admonition,
 .md-typeset details {
   border-radius: 0.45rem;
 }
 
 /* indigo left rule on blockquotes */
-.md-typeset blockquote {
+[dir] .md-typeset blockquote {
   border-left: 0.2rem solid var(--ml-indigo);
 }
 
@@ -93,8 +105,13 @@
 .ml-hero-grid {
   display: grid;
   gap: 0.8rem;
-  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   margin: 1.5rem 0 2rem;
+}
+
+/* Markdown wraps each card in a <p>; its margins would add to the grid gap */
+.md-typeset .ml-hero-grid > p {
+  margin: 0;
 }
 
 .md-typeset .ml-card {
@@ -107,7 +124,7 @@
   font-size: 1.05rem;
   font-weight: 700;
   gap: 0.55rem;
-  min-height: 5rem;
+  min-height: 3.6rem;
   padding: 1rem;
   text-decoration: none;
   transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
@@ -159,7 +176,7 @@
   }
 
   .md-typeset .ml-card {
-    min-height: 4.25rem;
+    min-height: 3.2rem;
   }
 }
 

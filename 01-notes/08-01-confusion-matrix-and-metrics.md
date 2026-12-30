@@ -142,9 +142,11 @@ The confusion matrix becomes c × c, with correct predictions on the diagonal. A
 
 > **Exercises:** [08 · Evaluation & Overfitting exercises](../02-exercises/08-evaluation-exe.md)
 >
+> **Quiz:** [Module 08 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=08)
+>
 > **Project:** [08 · Evaluation Lab](../04-projects/08-evaluation-lab/README.md)
 
 ---
 
-⬅️ Previous: [07-03: k-Nearest Neighbors](07-03-k-nearest-neighbors.md)
+⬅️ Previous: [07-03: k-Nearest Neighbors](07-03-k-nearest-neighbors.md)  
 ➡️ Next: [08-02: ROC Curves, AUC & Costs](08-02-roc-and-cost-sensitive.md)

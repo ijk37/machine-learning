@@ -1,6 +1,8 @@
 # 05 · Exercises: Rule-Based Classification
 
 > **Notes reference:** [05-01](../01-notes/05-01-classification-task.md) · [05-02](../01-notes/05-02-rule-based-classifiers.md) · [05-03](../01-notes/05-03-learning-rules.md)
+>
+> **Quiz:** [Module 05 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=05)
 
 ---
 
@@ -247,5 +249,5 @@ r6: (Credit = Poor) ∧ (Employment = Self) ∧ (Owns home = No)     → No    #
 
 ---
 
-⬅️ Previous: [04 · Exercises: Similarity & Distance](04-similarity-exe.md)
+⬅️ Previous: [04 · Exercises: Similarity & Distance](04-similarity-exe.md)  
 ➡️ Next: [06 · Exercises: Decision Trees](06-decision-trees-exe.md)

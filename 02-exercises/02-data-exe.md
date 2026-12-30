@@ -1,6 +1,8 @@
 # 02 · Exercises: Data & Data Quality
 
 > **Notes reference:** [02-01](../01-notes/02-01-attributes-and-scales.md) · [02-02](../01-notes/02-02-types-of-data-sets.md) · [02-03](../01-notes/02-03-data-quality.md)
+>
+> **Quiz:** [Module 02 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=02)
 
 ---
 
@@ -170,5 +172,5 @@ mean = 510.3 / 5 = 102.06 g      spread: 101.9 to 102.2 (within 0.3 g)
 
 ---
 
-⬅️ Previous: [01 · Exercises: Foundations](01-foundations-exe.md)
+⬅️ Previous: [01 · Exercises: Foundations](01-foundations-exe.md)  
 ➡️ Next: [03 · Exercises: Data Preprocessing](03-preprocessing-exe.md)

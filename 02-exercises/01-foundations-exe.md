@@ -1,6 +1,8 @@
 # 01 · Exercises: Foundations of Data Mining
 
 > **Notes reference:** [01-01](../01-notes/01-01-what-is-data-mining.md) · [01-02](../01-notes/01-02-data-mining-tasks.md) · [01-03](../01-notes/01-03-process-and-ethics.md)
+>
+> **Quiz:** [Module 01 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=01)
 
 ---
 
@@ -148,5 +150,5 @@ A churn model is **85%** accurate on test data. In that test data, **85%** of cu
 
 ---
 
-⬅️ Previous: [All exercise sets](README.md)
+⬅️ Previous: [All exercise sets](README.md)  
 ➡️ Next: [02 · Exercises: Data & Data Quality](02-data-exe.md)

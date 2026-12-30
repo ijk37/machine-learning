@@ -158,9 +158,11 @@ Softmax is also the standard output layer of classification neural networks ([10
 
 > **Exercises:** [09 · Regression & Linear Models exercises](../02-exercises/09-regression-linear-models-exe.md)
 >
+> **Quiz:** [Module 09 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=09)
+>
 > **Project:** [10 · Perceptron & Logistic Regression](../04-projects/10-perceptron-and-logistic-regression/README.md)
 
 ---
 
-⬅️ Previous: [09-04: Linear Discriminants & the Perceptron](09-04-linear-discriminants-and-perceptron.md)
+⬅️ Previous: [09-04: Linear Discriminants & the Perceptron](09-04-linear-discriminants-and-perceptron.md)  
 ➡️ Next: [10-01: Neurons & Perceptrons](10-01-neurons-and-perceptrons.md)

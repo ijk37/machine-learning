@@ -170,9 +170,11 @@ Resample the **training** data only. The test data must keep the real-world clas
 
 > **Exercises:** [08 · Evaluation & Overfitting exercises](../02-exercises/08-evaluation-exe.md)
 >
+> **Quiz:** [Module 08 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=08)
+>
 > **Project:** [08 · Evaluation Lab](../04-projects/08-evaluation-lab/README.md)
 
 ---
 
-⬅️ Previous: [08-01: Confusion Matrix & Metrics](08-01-confusion-matrix-and-metrics.md)
+⬅️ Previous: [08-01: Confusion Matrix & Metrics](08-01-confusion-matrix-and-metrics.md)  
 ➡️ Next: [08-03: Holdout & Cross-Validation](08-03-holdout-and-cross-validation.md)

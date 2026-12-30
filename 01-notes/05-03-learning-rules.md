@@ -173,9 +173,11 @@ Rules read off a tree are automatically **mutually exclusive and exhaustive**. T
 
 > **Exercises:** [05 · Rule-Based Classification exercises](../02-exercises/05-rule-based-exe.md)
 >
+> **Quiz:** [Module 05 quiz](https://ijk37.com/machine-learning/03-quiz/quiz.html?topic=05)
+>
 > **Project:** [04 · Rule Learner](../04-projects/04-rule-learner/README.md)
 
 ---
 
-⬅️ Previous: [05-02: Rule-Based Classifiers](05-02-rule-based-classifiers.md)
+⬅️ Previous: [05-02: Rule-Based Classifiers](05-02-rule-based-classifiers.md)  
 ➡️ Next: [06-01: Hunt's Algorithm & Test Conditions](06-01-hunts-algorithm-and-splits.md)
